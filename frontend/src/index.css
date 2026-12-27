@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #222; display: block; }
+#root { width: auto; max-width: none; margin: 0; border: none; text-align: left; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; background: #1f3a5f; }
+.navbar a, .navbar button { color: #fff; margin-left: 16px; text-decoration: none; background: none; border: none; cursor: pointer; font-size: 1rem; }
+.navbar .logo { font-weight: bold; font-size: 1.2rem; margin: 0; }
+.container { max-width: 800px; margin: 24px auto; padding: 0 16px; }
+.card { background: #fff; padding: 16px 20px; border-radius: 8px; margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+.form { display: flex; flex-direction: column; gap: 10px; }
+input, select, textarea { padding: 9px; border: 1px solid #ccc; border-radius: 6px; font: inherit; }
+textarea { min-height: 90px; }
+button[type=submit], .btn { padding: 9px 14px; background: #1f3a5f; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+.filtres { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+.erreur { color: #b00020; }
+.lien { background: none; border: none; color: #1f3a5f; text-decoration: underline; cursor: pointer; font: inherit; padding: 0; }
